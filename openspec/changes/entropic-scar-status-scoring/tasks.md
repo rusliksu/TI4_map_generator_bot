@@ -25,6 +25,6 @@
 
 ## 2. Проверка и подготовка upstream diff
 
-- [ ] 2.1 Применить Spotless, выполнить focused/full релевантные Maven-тесты и проверить чистый diff относительно `upstream/master`
+- [x] 2.1 Применить Spotless, выполнить focused/full релевантные Maven-тесты и проверить чистый diff относительно `upstream/master`
   - Интерфейсы: production/test patch → отдельный clean PR commit без planning-файлов
   - Проверка: `mvn spotless:apply`, `mvn test`, `git diff --check` и инвентаризация `git diff --name-only upstream/master`
