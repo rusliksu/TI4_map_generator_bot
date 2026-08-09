@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "mission_slug": "entropic-scar-scoring-guard-01KZKARZ",
+  "mission_id": "01KZKARZR3N0EXPVQXG9W9W7MF",
+  "mission_branch": "kitty/mission-entropic-scar-scoring-guard-01KZKARZ",
+  "target_branch": "codex/entropic-scar-status-scoring",
+  "lanes": [
+    {
+      "lane_id": "lane-a",
+      "wp_ids": [
+        "WP01"
+      ],
+      "write_scope": [
+        "src/main/java/ti4/helpers/StatusHelper.java",
+        "src/main/java/ti4/service/tech/EntropicScarService.java",
+        "src/test/java/ti4/helpers/StatusHelperTest.java",
+        "src/test/java/ti4/service/tech/EntropicScarServiceTest.java"
+      ],
+      "predicted_surfaces": [
+        "api",
+        "artifact-rendering",
+        "legacy-cleanup",
+        "tracker-integration"
+      ],
+      "depends_on_lanes": [],
+      "parallel_group": 0
+    }
+  ],
+  "computed_at": "2026-08-09T15:04:42.433336+00:00",
+  "computed_from": "dependency_graph+ownership",
+  "planning_artifact_wps": []
+}
