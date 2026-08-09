@@ -22,7 +22,7 @@ history:
 - timestamp: '2026-08-09T15:01:55Z'
   event: planned
   actor: codex
-agent_profile: implementer-ivan
+agent_profile: java-jenny
 authoritative_surface: src/main/java/ti4/
 create_intent:
 - src/main/java/ti4/service/tech/EntropicScarService.java
@@ -41,7 +41,7 @@ tags: []
 ## ⚡ Do This First: Load Agent Profile
 
 Before reading implementation details or editing files, load the assigned
-`implementer-ivan` profile through `/ad-hoc-profile-load`. Apply that profile for
+`java-jenny` profile through `/ad-hoc-profile-load`. Apply that profile for
 this work package, then continue below.
 
 ## Objective
