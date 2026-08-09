@@ -17,7 +17,8 @@ subtasks:
 - T002
 - T003
 - T004
-agent: codex
+agent: "codex"
+assignee: "codex"
 history:
 - timestamp: '2026-08-09T15:01:55Z'
   event: planned
@@ -276,3 +277,7 @@ Reviewers should verify:
 ```text
 spec-kitty agent action implement WP01 --agent codex
 ```
+
+## Activity Log
+
+- 2026-08-09T15:54:47Z – codex – Implementation committed in clean upstream PR branch; CI approval pending
