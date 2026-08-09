@@ -26,9 +26,9 @@ existing path.
 
 ### Included subtasks
 
-- [ ] T001 Add regression tests for Scar eligibility and scoring deferral (WP01)
-- [ ] T002 Implement canonical Entropic Scar eligibility service (WP01)
-- [ ] T003 Reuse eligibility in prompt generation and guard status scoring (WP01)
+- [x] T001 Add regression tests for Scar eligibility and scoring deferral (WP01)
+- [x] T002 Implement canonical Entropic Scar eligibility service (WP01)
+- [x] T003 Reuse eligibility in prompt generation and guard status scoring (WP01)
 - [ ] T004 Format, test, and inventory the clean upstream diff (WP01)
 
 ### Implementation sketch
