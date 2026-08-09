@@ -1,0 +1,15 @@
+{
+  "created_at": "2026-08-09T13:18:12.230362+00:00",
+  "flattened": false,
+  "friendly_name": "Entropic Scar Scoring Guard",
+  "mission_id": "01KZKARZR3N0EXPVQXG9W9W7MF",
+  "mission_number": null,
+  "mission_slug": "entropic-scar-scoring-guard-01KZKARZ",
+  "mission_type": "software-dev",
+  "pr_bound": true,
+  "purpose_context": "At the start of status scoring, a player with a ship in Entropic Scar and a payable remaining faction technology must resolve that technology choice before the bot decides that no public objective is scoreable. Preserve existing auto-pass behavior when no such pending choice exists.",
+  "purpose_tldr": "Prevent false no-score auto-marking while an Entropic Scar technology choice can change objective eligibility.",
+  "slug": "entropic-scar-scoring-guard-01KZKARZ",
+  "target_branch": "master",
+  "topology": "single_branch"
+}
